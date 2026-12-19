@@ -8,4 +8,4 @@ if (line.length > 160 || line.trim() !== line || /[\r\n]/.test(line)) throw new 
 let dir = process.env.OUTPUT_DIR || '/output';
 try { fs.mkdirSync(dir, {recursive:true}); fs.writeFileSync(path.join(dir,'entry.txt'), line, 'utf8'); }
 catch (err) { dir = path.join(process.cwd(),'output'); fs.mkdirSync(dir,{recursive:true}); fs.writeFileSync(path.join(dir,'entry.txt'), line, 'utf8'); }
-console.log('wrote', path.join(dir,'entry.txt'), line.length, 'characters');
+console.log('wrote', path.join(dir,'entry.txt'), line.length, 'of 160 characters');

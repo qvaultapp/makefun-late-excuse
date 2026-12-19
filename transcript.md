@@ -1,6 +1,7 @@
-# Build transcript (summary)
+# How this entry was built
 
-- Read bounty brief: one line, at most 160 characters, written to /output/entry.txt.
-- Drafted for a specific comic image and a twist in the final clause; checked character count in code.
-- Implemented dependency-free main.ts, ran it locally, verified entry.txt contents and length.
-- No entry fee, no external assets.
+- Brief: one line, funny excuse for lateness, 160 characters maximum, delivered as `/output/entry.txt`.
+- Joke construction: a mundane start (alarm), an absurd obstacle (a goat charging tolls), and a final clause that escalates the embarrassment instead of resolving it.
+- Implementation: dependency-free Node script with explicit gate checks for length, trimming, and single-line output, plus a local fallback folder when `/output` is unavailable.
+- Verification: ran the script locally, confirmed the output file holds exactly one line of 126 characters.
+- Cost: free entry only; no fee, stake, or external assets involved.
